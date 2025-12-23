@@ -11,7 +11,7 @@ const Hero = () => (
     </p>
     <div className="mt-10">
        <a href="#book" className="bg-emerald-500 text-white px-10 py-4 rounded-full font-bold text-lg shadow-lg shadow-emerald-200 hover:bg-emerald-600 transition-all transform hover:scale-105">
-         WhatsApp Appointment Now
+        Appointment Now
        </a>
     </div>
   </div>
